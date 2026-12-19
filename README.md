@@ -70,6 +70,6 @@ I work on embedded firmware and the tooling around it.
 
 <p align="center">
   <sub>Last updated: <!-- LAST_UPDATED:START -->
-2026-12-18 05:29 UTC
+2026-12-19 05:20 UTC
 <!-- LAST_UPDATED:END --></sub>
 </p>
